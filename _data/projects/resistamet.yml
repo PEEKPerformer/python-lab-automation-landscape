@@ -1,0 +1,17 @@
+name: ResistaMet
+description: Desktop app for resistance, I-V sweep, constant voltage/current, four-point probe (ASTM F84 corrections) and van der Pauw (ASTM F76) measurements with a Keithley 2400-series SourceMeter
+repo_url: https://github.com/PEEKPerformer/ResistaMet-GUI
+docs_url: https://bfer.land/ResistaMet-GUI/
+license: MIT
+project_focus: Ready-to-run electrical characterization with one SourceMeter
+test_framework: pytest
+communication_types: SCPI
+transport_layers: GPIB, VISA (pyvisa), own user-space driver for the NI GPIB-USB-HS
+has_procedures: true
+has_gui: true
+gui_technology: Tauri and React, with a Python backend
+has_unit_support: false
+unit_library: 
+instrument_categories: SMUs (Keithley 2400 series)
+remarks: Listed by the author. Tested on a Keithley 2400 and 2420 only. Includes a simulated instrument. Zenodo DOI 10.5281/zenodo.19919751
+collected_by: "@PEEKPerformer"
